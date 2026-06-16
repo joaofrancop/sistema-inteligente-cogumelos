@@ -9,7 +9,7 @@ Documento de entrega e análise: o que foi implementado, resultados obtidos, **d
 ## 1. Estrutura entregue
 
 ```
-Avaliacao-16-06/
+sistema-inteligente-cogumelos/
 ├── README.md
 ├── RELATORIO-AVALIACAO.md          ← este documento
 ├── requirements.txt
@@ -215,7 +215,8 @@ Teste isolado: árvore de decisão só com `odor` → ~**98,5%** acurácia.
 ## 10. Como executar
 
 ```powershell
-cd "C:\Users\joao_\OneDrive\Documents\Faculdade\Sistemas inteligentes avancados\Avaliacao-16-06"
+git clone https://github.com/joaofrancop/sistema-inteligente-cogumelos.git
+cd sistema-inteligente-cogumelos
 pip install -r requirements.txt
 python treinar_modelo.py
 python inferencia.py

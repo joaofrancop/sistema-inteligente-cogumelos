@@ -5,7 +5,7 @@ Sistema inteligente que classifica um cogumelo desconhecido como **venenoso** (`
 ## Estrutura
 
 ```
-Avaliacao-16-06/
+sistema-inteligente-cogumelos/
 ├── README.md
 ├── RELATORIO-AVALIACAO.md     ← documentação completa para entrega/apresentação
 ├── requirements.txt
@@ -19,12 +19,17 @@ Avaliacao-16-06/
 
 ## Como executar
 
+Na raiz do projeto (pasta onde está este `README.md`):
+
 ```powershell
-cd "C:\Users\joao_\OneDrive\Documents\Faculdade\Sistemas inteligentes avancados\Avaliacao-16-06"
+git clone https://github.com/joaofrancop/sistema-inteligente-cogumelos.git
+cd sistema-inteligente-cogumelos
 pip install -r requirements.txt
 python treinar_modelo.py
 python inferencia.py
 ```
+
+Se você já clonou ou baixou o repositório, basta entrar na pasta do projeto e rodar os três últimos comandos.
 
 ## Decisão principal (resumo)
 
